@@ -8,7 +8,6 @@
 - **Pregunta que hice:** 1. ¿Cómo se calculan y aplican el punto de equilibrio y el margen de contribución en un alojamiento turístico tipo lodge? Incluí el desglose de costos fijos y variables habituales y mostrá un ejemplo numérico paso a paso usando estas fórmulas:
 *Margen de contribución por noche = precio − costo variable*
 *Punto de equilibrio (en noches) = costos fijos ÷ margen de contribución*
-
 - **Dato obtenido:** No lo adjunto por extensión, dicho dato esta en el link de Perplexity.
 
 ## Búsqueda 2
@@ -18,5 +17,4 @@
 
 ## Búsqueda 3
 - **Pregunta que hice:** 3. ¿Cómo se calculan y qué miden los indicadores de gestión hotelera tasa de ocupación, tarifa promedio diaria (ADR) e ingreso por habitación disponible (RevPAR)? Aplicalos en un ejemplo numérico usando los valores de referencia encontrados en la búsqueda anterior para Puerto Iguazú.
-- 
 - **Dato obtenido:** No lo adjunto por extensión, dicho dato esta en el link de Perplexity.
